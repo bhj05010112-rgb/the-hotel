@@ -1,0 +1,6 @@
+{
+  "name": "Deep Shaft: 3D Elevator Descent",
+  "description": "A 3D subterranean salvage game where you ride an industrial cargo elevator deeper floor by floor, scavenge relics to meet the quota, evade security drones, and pull the descent lever.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
